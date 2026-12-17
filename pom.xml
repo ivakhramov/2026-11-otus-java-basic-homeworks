@@ -7,6 +7,10 @@
     <groupId>ru.otus.java.basic</groupId>
     <artifactId>2026-11-otus-java-basic-homeworks</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>hw01-lecture03-syntax</module>
+    </modules>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
